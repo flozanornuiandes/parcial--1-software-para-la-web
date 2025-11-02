@@ -1,0 +1,28 @@
+<div class="container">
+  <div class="table-responsive">
+    <table class="table">
+      <thead>
+        <tr>
+          <th class="col-1">#</th>
+          <th class="col-3">Marca</th>
+          <th class="col-5">Línea</th>
+          <th class="col-3">Modelo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let vehiculo of vehiculos; let i = index">
+          <td class="col-1">{{ i + 1 }}</td>
+          <td class="col-3">{{ vehiculo.marca }}</td>
+          <td class="col-5">{{ vehiculo.linea }}</td>
+          <td class="col-3">{{ vehiculo.modelo }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="brand-count-section mt-4">
+    <p *ngFor="let item of marcaCounts" class="brand-count-item">
+      Total {{ item.marca }}: {{ item.count }}
+    </p>
+  </div>
+</div>
